@@ -1,12 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap');
+@import url('https://googleapis.com');
 
 :root {
   --navy: #03091f;
   --ink: #f8f5ee;
   --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: 'Montserrat', Arial, sans-serif;
-  --texture: url("fond-texture.jpg");
-  --painting: url("main-image.jpeg");
+  --texture: url("images/fond-texture.jpg");
+  --painting: url("images/main-image.jpeg");
 }
 
 
@@ -504,6 +504,13 @@ h1 {
 }
 
 .site-footer > a {
+  display: block;
+  width: 130px;
+  height: 44px;
+  overflow: hidden;
+}
+
+.site-footer > a img {
   display: block;
   width: 130px;
   height: 44px;
